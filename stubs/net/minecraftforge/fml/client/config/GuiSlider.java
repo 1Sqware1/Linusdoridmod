@@ -1,0 +1,1 @@
+package net.minecraftforge.fml.client.config; public class GuiSlider extends net.minecraft.client.gui.GuiButton { public GuiSlider(int id,int x,int y,int w,int h,String pre,String suf,double min,double max,double cur,boolean dec,boolean str){} public int getValueInt(){return 0;} }
